@@ -70,8 +70,8 @@
       Next Camp
     </a>
     
-    <a href="/program/" class="navbar-item">
-      Program
+    <a href="/about/" class="navbar-item">
+      About the IAYC
     </a>
     
     <a href="/impressions/" class="navbar-item">
@@ -152,7 +152,7 @@
       
       <a href="/nextcamp/">Next Camp</a>
       
-      <a href="/program/">Program</a>
+      <a href="/about/">About the IAYC</a>
       
       <a href="/impressions/">Impressions</a>
       
@@ -274,32 +274,25 @@
 
     <!-- Follow Buttons -->
     <div class="flex flex-wrap justify-center gap-3 mt-8 mb-8">
-      <!-- View all news button -->
-      <a href="/news/"
-        class="text-white font-medium text-base px-5 py-2.5 border-2 border-light-blue rounded-full bg-dark-dark-blue hover:brightness-200 active:brightness-200 transition-all  flex items-center gap-2">
-        <i class="fas fa-newspaper"></i>
-        <span class="hidden sm:inline">View all news</span>
-      </a>
-
       <!-- Newsletter signup button -->
       <a href="https://forms.gle/unQnRQoMVyR4mX7K7" target="_blank"
         class="text-white font-medium text-base px-5 py-2.5 bg-dark-red border-2 border-dark-red rounded-full hover:brightness-150 active:brightness-150 transition-all  flex items-center gap-2">
-        <i class="fas fa-envelope"></i>
-        <span class="hidden sm:inline">Newsletter</span>
+        <i class="fas fa-newspaper"></i>
+        <span>Newsletter</span>
       </a>
 
       <!-- Facebook button -->
       <a href="https://www.facebook.com/IAYC.astro" target="_blank"
-        class="text-white font-medium text-base px-5 py-2.5 bg-blue-600 border-2 border-blue-600 rounded-full hover:brightness-320 active:brightness-160 transition-all  flex items-center gap-2">
+        class="text-white font-medium text-base px-5 py-2.5 bg-blue-600 border-2 border-blue-600 rounded-full hover:brightness-160 active:brightness-160 transition-all  flex items-center gap-2">
         <i class="fab fa-facebook-f"></i>
-        <span class="hidden sm:inline">Facebook</span>
+        <span>Facebook</span>
       </a>
 
       <!-- Instagram button -->
       <a href="https://www.instagram.com/iayc_astro/" target="_blank"
         class="text-white font-medium text-base px-5 py-2.5 bg-gradient-to-tr from-yellow-500 via-pink-600 to-purple-800 rounded-full hover:brightness-160 active:brightness-160 transition-all  flex items-center gap-2">
         <i class="fab fa-instagram"></i>
-        <span class="hidden sm:inline">Instagram</span>
+        <span>Instagram</span>
       </a>
     </div>
     <!-- LightWidget WIDGET -->
@@ -321,7 +314,7 @@
     <h2 class="text-center mt-8 mb-16 !text-light-purple">About the IAYC</h2>
 
     <!-- First chunk: Image left, text right -->
-    <div class="grid grid-cols-1 gap-12 items-center my-8 md:grid-cols-2">
+    <div class="grid grid-cols-1 gap-8 md:gap-12 items-center my-8 md:grid-cols-2">
       <div class="order-2 md:order-1">
         <img src="/assets/images/home/observation-field.jpg"
           alt="Participants, illuminated by red lights, gathered around a telescope on the observation field in front of a cluster of trees."
@@ -340,7 +333,7 @@
     </div>
 
     <!-- Second chunk: Text left, image right -->
-    <div class="grid grid-cols-1 gap-12 items-center my-8 md:grid-cols-2">
+    <div class="grid grid-cols-1 gap-8 md:gap-12 items-center my-8 md:grid-cols-2">
       <div>
         <p class="leading-8">
           The amount of knowledge to be gained from the IAYC is limitless. You
@@ -359,7 +352,7 @@
     </div>
 
     <!-- Third chunk: Image left, text right -->
-    <div class="grid grid-cols-1 gap-12 items-center my-8 md:grid-cols-2">
+    <div class="grid grid-cols-1 gap-8 md:gap-12 items-center my-8 md:grid-cols-2">
       <div class="order-2 md:order-1">
         <img src="/assets/images/home/working-group-time.jpg" alt="Camp life"
           class="w-full h-64 object-cover rounded-lg border-2 border-dark-purple/50" />
@@ -368,7 +361,7 @@
         <h3 class="mb-4 mt-6">Get to know us</h3>
         <p class="leading-8">
           You can find more information about what camp is like on the
-          <a href="/program/" class="text-blue-300!">Program</a> page of our website.
+          <a href="/about/" class="text-blue-300!">About the IAYC</a> page of our website.
           <span class="mb-4 block"></span>
           We invite you to read the
           <a href="/impressions/" class="text-blue-300!">Camp Impressions</a> page
@@ -379,7 +372,7 @@
     </div>
 
     <!-- Fourth chunk: Text left, image right -->
-    <div class="grid grid-cols-1 gap-12 items-center my-8 md:grid-cols-2">
+    <div class="grid grid-cols-1 gap-8 md:gap-12 items-center my-8 md:grid-cols-2">
       <div>
         <h3 class="mb-4 mt-6">Ready to join us?</h3>
         <p class="leading-8">
@@ -411,57 +404,52 @@
     </p>
     <!-- Donation Cards -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-8">
+
       <!-- PayPal  Card -->
       <div class="card bg-dark-green text-center">
         <i class="fab fa-paypal text-5xl text-light-green"></i>
         <h3 class="text-lg leading-tight mt-6 mb-4 break-words !text-light-green">PayPal</h3>
-        <p>
-          Make a one-time or monthly donation to help us keep camp fees low,
-          purchase new equipment, and provide grants to participants in need.
+        <p class="mb-4">
+          Make a one-time or monthly donation to help us manage camp fees,
+          purchase equipment, and provide grants to participants in need.
         </p>
         <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=treasurer@iayc.org&item_name=Help us promote astronomy to young people from around the world!&currency_code=EUR"
           target="_blank"
-          class="inline-flex items-center justify-center flex-grow bg-dark-red text-white font-medium text-base my-4 py-2.5 px-5 rounded-full transition-all  no-underline hover:brightness-150 active:brightness-150">
+          class="inline-flex items-center justify-center mt-auto bg-dark-red text-white font-medium text-base my-4 py-2.5 px-5 rounded-full transition-all  no-underline hover:brightness-150 active:brightness-150">
           Donate via PayPal
         </a>
-        <p class="text-xs h-6 flex items-center justify-center">Tax-deductible in many countries.</p>
       </div>
 
-
-      <!-- Sponsorship Card -->
-      <div class="card bg-dark-green text-center">
-        <i class="fas fa-satellite text-5xl text-light-green"></i>
-        <h3 class="text-lg leading-tight mt-6 mb-4 break-words !text-light-green">GoFundMe</h3>
-        <p>
-          Help us update our equipment ahead of the 60th IAYC and solar eclipse! Our wishlist can be found on
-          the campaign page below.
-        </p>
-        <a href="https://www.gofundme.com/f/help-the-iayc-to-buy-new-equipment-pfx8k"
-          class="inline-flex items-center justify-center flex-grow bg-dark-red text-white font-medium text-base my-4 py-2.5 px-5 rounded-full transition-all  no-underline hover:brightness-150"
-          target="_blank">
-          Donate via GoFundMe
-        </a>
-        <p class="text-xs h-6 text-center">
-          For equipment donations, contact us at <a href="mailto:sponsorship@iayc.org"
-            class="text-blue-300!">sponsorship@iayc.org</a>.
-        </p>
-      </div>
       <!-- Donorbox Card -->
       <div class="card bg-dark-green text-center">
-        <i class="fas fa-sync-alt text-5xl text-light-green"></i>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.89 214.89" role="img" aria-label="Donorbox"
+          class="h-12 w-12 mx-auto text-light-green" fill="currentColor">
+          <path d="m214.89,20.58v173.73c0,11.4-9.18,20.58-20.58,20.58H20.58c-11.4,0-20.58-9.18-20.58-20.58V20.58C0,9.18,9.18,0,20.58,0h86.66c2.87,0,5.41,1.15,7.3,3.03,1.8,1.89,3.03,4.43,3.03,7.3v30.17c0,5.66-4.59,10.33-10.33,10.33s-10.33-4.59-10.33-10.33v-19.84H30.42c-5.41,0-9.84,4.43-9.84,9.84v154.14c0,5.49,4.43,9.84,9.84,9.84h154.14c5.41,0,9.84-4.35,9.84-9.84V30.5c0-.74-.16-4.26-2.95-6.97,0,0-2.3-2.21-5.17-2.71-.33-.08-.74-.08-.74-.08-.33,0-.66-.08-.98-.08h-26.89c-5.66,0-10.33-4.67-10.33-10.33S152.01,0,157.66,0h36.65c11.4-.08,20.58,9.18,20.58,20.58Z" />
+          <path d="m147.33,95.43c0,9.76-6.31,20.09-18.78,30.83-6.56,5.58-13.77,10.49-21.32,14.51-7.54-4.1-14.76-9.02-21.32-14.59-12.54-10.74-18.86-21.07-18.86-30.83,0-12.05,7.95-20.58,18.86-20.58,5,0,7.95.49,11.31,2.13,1.97.9,3.69,2.13,5.17,3.61l4.84,4.92,4.76-4.92c1.48-1.56,3.28-2.79,5.25-3.77,3.28-1.48,6.07-1.97,11.23-1.97,10.82.16,18.86,8.85,18.86,20.66Z" />
+        </svg>
         <h3 class="text-lg leading-tight mt-6 mb-4 break-words !text-light-green">Donorbox</h3>
-        <p>
+        <p class="mb-4">
           Set up monthly or yearly recurring donations to help us plan for the
-          future and support ongoing operations. Leave us a message on our donor
-          wall!
+          future and support ongoing operations. Leave us a message!
         </p>
         <a href="https://donorbox.org/support-the-iayc" target="_blank"
-          class="inline-flex items-center justify-center flex-grow bg-dark-red text-white font-medium text-base my-4 py-2.5 px-5 rounded-full transition-all  no-underline hover:brightness-150 active:brightness-150">
+          class="inline-flex items-center justify-center mt-auto bg-dark-red text-white font-medium text-base my-4 py-2.5 px-5 rounded-full transition-all  no-underline hover:brightness-150 active:brightness-150">
           Donate via Donorbox
         </a>
-        <p class="text-xs h-6 text-center">
-          Easy recurring donations with automatic receipts.
+      </div>
+
+      <!-- Direct Donation Card -->
+      <div class="card bg-dark-green text-center">
+        <i class="fas fa-handshake text-5xl text-light-green"></i>
+        <h3 class="text-lg leading-tight mt-6 mb-4 break-words !text-light-green">Direct</h3>
+        <p class="mb-4">
+          We are happy to accept cash and equipment donations via direct bank transfer.
+          Please contact us at <a href="mailto:treasurer@iayc.org" class="text-light-blue">treasurer@iayc.org</a>.
         </p>
+        <a href="mailto:treasurer@iayc.org"
+          class="inline-flex items-center justify-center mt-auto bg-dark-red text-white font-medium text-base my-4 py-2.5 px-5 rounded-full transition-all  no-underline hover:brightness-150 active:brightness-150">
+          Email Treasurer
+        </a>
       </div>
 
     </div>
@@ -522,7 +510,8 @@
       </a>
     </div>
   </div>
-</section></main>
+</section>
+</main>
   <footer class="p-8 border-t border-dark-purple mx-4">
   <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
     <div class="text-left">
