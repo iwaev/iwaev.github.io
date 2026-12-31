@@ -36,6 +36,7 @@ BASE STYLES & DESIGN SYSTEM
   --color-dark-gray: #343a40;
   --font-title: "CS Gordon", sans-serif;
   --font-primary: "Figtree", sans-serif;
+  --shadow-toc-glow: 0 0 10px 0 var(--color-dark-red);
   
   --navbar-height: 4rem;
 }

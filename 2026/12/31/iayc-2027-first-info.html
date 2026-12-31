@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Analytics tracking for the website. Loads the gtag.js library asynchronously. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JXK0C8CCVF"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JXK0C8CCVF');
+    </script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width initial-scale=1" />
+
+    <!-- Sets the page title: uses page title if available, otherwise site title. -->
+    <title>IAYC 2027 First Info</title>
+    
+    <!-- Sets the meta description for SEO using the site description. -->
+    <meta name="description" content="The International Astronomical Youth Camp is an annual summer camp for people aged between 16-24 years old who are interested in astronomy and astrophysics.
+">
+
+    <!-- Make canonical link for better SEO. -->
+    <link rel="canonical" href="https://iayc.org/2026/12/31/iayc-2027-first-info.html">
+
+    <!-- Sets the tiny icon for the site. -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/logos/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/logos/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logos/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/assets/images/logos/favicon/site.webmanifest">
+    
+    <!-- Redirect browsers looking for favicons at root to correct location -->
+    <link rel="apple-touch-icon-precomposed" href="/assets/images/logos/favicon/apple-touch-icon.png">
+    <link rel="shortcut icon" href="/assets/images/logos/favicon/favicon.ico">
+    
+    <!-- Import Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS: links to the main stylesheet for the site. -->
+    <link rel="stylesheet" href="/assets/css/compiled.css">
+    
+</head>
+
+
+<body>
+  <!-- Define navigation data directly in header.html using arrays -->
+
+
+
+
+
+
+<!-- Positioning of the header box -->
+<header
+  class="w-full fixed top-0 left-0 z-50 transition-transform  ease-in-out text-light-purple px-4"
+>
+  <!-- Desktop navbar -->
+<nav
+  class="flex max-w-4xl mx-auto items-center justify-between rounded-full h-16 px-6 mt-4 bg-dark-purple/95 shadow-lg shadow-black">
+  <!-- Logo/Brand -->
+  <a href="/" class="flex items-center space-x-2">
+    <img src="/assets/images/logos/header-light.png" alt="IAYC header logo" class="h-8 w-auto" />
+    <span class="text-xl text-light-purple !font-title hover:text-white active:text-white">IAYC</span>
+  </a>
+
+  <!-- Desktop Navigation -->
+  <div class="hidden md:flex flex-1 items-center justify-center font-medium space-x-8">
+    <!-- Main navigation links -->
+    
+    <a href="/nextcamp/" class="navbar-item">
+      Next Camp
+    </a>
+    
+    <a href="/about/" class="navbar-item">
+      About
+    </a>
+    
+    <a href="/impressions/" class="navbar-item">
+      Impressions
+    </a>
+    
+    <a href="/news/" class="navbar-item">
+      News
+    </a>
+    
+    <a href="/faq/" class="navbar-item">
+      FAQ
+    </a>
+    
+
+    <!-- More dropdown -->
+    <div class="relative group">
+      <button id="more-toggle" class="menu-button flex items-center hover:text-white active:text-white">
+        More
+        <i class="fa-solid fa-chevron-down w-4 h-4 ml-1"></i>
+      </button>
+      <div id="more-panel"
+        class="menu-panel w-48 absolute top-full mt-2 invisible z-60 text-left shadow-xl shadow-black">
+        
+        <a href="/about-iwa/">About IWA</a>
+        
+        <a href="/equipment/">Equipment</a>
+        
+        <a href="/diversity/">Diversity</a>
+        
+        <a href="/contact/">Contact Us</a>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- Apply button in the desktop navbar (shown when the latest camp post is a first-info) -->
+  
+  
+  <div class="hidden md:flex items-center">
+    <a href="https://apply.iayc.org"
+      class="rounded-full px-4 py-2 text-white font-medium transition-all bg-dark-red hover:brightness-150 active:brightness-150">
+      Apply
+    </a>
+  </div>
+  
+
+  <!-- Mobile menu button -->
+  <div class="md:hidden flex items-center">
+    <button onclick="toggleMobileMenu()" class="menu-button flex items-center group">
+      <i class="fas fa-bars text-2xl transition-colors group-hover:text-white"></i>
+    </button>
+  </div>
+  <!-- End of Mobile menu button -->
+</nav>
+  <!-- Mobile nav menu -->
+<div id="mobile-menu" class="md:hidden hidden fixed inset-0 z-40 bg-dark-dark-blue">
+  <!-- Mobile nav menu header -->
+  <div class="w-full fixed top-0 left-0 z-50 px-4">
+    <nav
+      class="flex max-w-4xl mx-auto items-center justify-between rounded-full h-16 px-6 mt-4 bg-dark-purple/50 shadow-lg shadow-black">
+      <!-- Logo/Brand -->
+      <a href="/" class="flex items-center space-x-2">
+        <img src="/assets/images/logos/header-light.png" alt="IAYC header logo"
+          class="h-8 w-auto" />
+        <span class="text-xl text-light-purple !font-title hover:text-white active:text-white">IAYC</span>
+      </a>
+
+      <!-- Mobile menu close button -->
+      <button onclick="toggleMobileMenu()" class="menu-button flex items-center group">
+        <i class="fas fa-times text-2xl transition-colors group-hover:text-white"></i>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Mobile nav menu content -->
+
+  <div class="flex flex-col min-h-full p-4 pt-[calc(var(--navbar-height)+2rem)]">
+    <div class="menu-panel w-full !bg-dark-dark-blue text-lg">
+      <!-- Main navigation links -->
+      
+      <a href="/nextcamp/">Next Camp</a>
+      
+      <a href="/about/">About</a>
+      
+      <a href="/impressions/">Impressions</a>
+      
+      <a href="/news/">News</a>
+      
+      <a href="/faq/">FAQ</a>
+      
+
+      <!-- Secondary navigation links -->
+      <p class="font-bold mt-4 border-t border-dark-purple">More</p>
+
+      <div class="ml-4">
+         <a href="/about-iwa/">About IWA</a>
+         <a href="/equipment/">Equipment</a>
+         <a href="/diversity/">Diversity</a>
+         <a href="/contact/">Contact Us</a>
+        
+      </div>
+
+      <!-- Apply Button (shown when the latest camp post is a first-info) -->
+      
+      
+      <div class="my-4">
+        <a href="https://apply.iayc.org"
+          class="bg-dark-red rounded-full text-xl text-center text-white items-center justify-center gap-2 w-full hover:brightness-150 active:brightness-150"
+          style="padding: 1rem 2rem !important;">
+          <i class="fas fa-rocket"></i> Apply Now
+        </a>
+      </div>
+      
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+</header>
+
+<!-- Load unified menu JavaScript -->
+<script src="/assets/js/menu.js"></script>
+
+  <main class="max-w-4xl mx-auto pt-[calc(var(--navbar-height)+2rem)] px-8 pb-8">
+    <h1 class="mb-2 mt-4 text-4xl font-bold leading-relaxed text-light-purple">IAYC 2027 First Info</h1>
+
+<!-- Display date, author, and meta if it is a post -->
+<p class="italic text-light-gray mb-6">
+	Dec 31, 2026
+	 • Dylan 
+	
+</p>
+
+<article class="prose max-w-none">
+	<p><strong>Applications are Open!</strong></p>
+
+<p><a href="FirstInfo2027.pdf">Download the First Info as a PDF here.</a></p>
+
+<p><a href="iayc_2027_poster.pdf">Download the application poster here.</a></p>
+<p>
+  <span style="display:inline-block; width:120px;"><strong>Dates:</strong></span>
+  8th – 28th August<br />
+
+  <span style="display:inline-block; width:120px;"><strong>Location:</strong></span>
+  Sankt Andreasberg, Germany<br />
+
+  <span style="display:inline-block; width:120px;"><strong>Age range:</strong></span>
+  16–24<br />
+
+  <span style="display:inline-block; width:120px;"><strong>Camp fee:</strong></span>
+  1190 €<br />
+
+  <span style="display:inline-block; width:120px;"><strong>Deadline:</strong></span>
+  <strong>26th March 2027, 23:59 (CET)</strong>
+</p>
+<p>The International Astronomical Youth Camp (IAYC) is a three-week-long summer camp aiming to promote knowledge of astronomy and related sciences in a unique international atmosphere. It is run by an international team of students and young scientists and organised by the
+<a href="/about-iwa/">International Workshop for Astronomy e.V.</a>.</p>
+
+<p><img src="eichsfelderhutte.jpg" alt="Eichsfelder hutte" class="image-flex" /></p>
+
+<p>More detailed information about the IAYC in general, participants, the daily
+schedule and observing during the IAYC can be found in the
+<a href="/about/">About the IAYC</a> section. We strongly recommend all prospective participants read this section as well as this First Info carefully!</p>
+
+<h1 id="about-the-iayc-2027">About the IAYC 2027</h1>
+
+<p>IAYC 2027 will be held at the <a href="https://harzbase-kids.de/">Eichsfelder Hütte</a>, <strong>in central Germnay</strong> The house is located southeast of Hanover and just outside of the small town St. Andreasberg (~1490 inhabitants). It is also situated directly on the border of the Harz National Park, surrounded by nature and wildlife.</p>
+
+<p>The camphouse itself is a hostel style dormitory with bedrooms of various sizes (2-8 beds). In addition, there is enough space for all the working groups and free-time activities (there are several common rooms available for socialising and other free time activities).</p>
+
+<p>The house also has plenty of space for outdoor activities e.g. a ping-pong table, soccer field, terrace, and nearby meadows. The area is beautiful for hiking and even has a nearby lake (~1,5 hour walk).</p>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2471.5571926014263!2d10.5268805413773!3d51.72284329505869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a51759382ba7f9%3A0xd9d6e6948d9f464c!2sEichsfelder%20H%C3%BCtte!5e0!3m2!1sen!2ses!4v1797259516127!5m2!1sen!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+<p><strong>Dates:</strong> 8th - 28th August, 2027 (Camp runs from Sunday evening to Saturday morning)<br />
+<strong>Camphouse:</strong> Eichsfelder Hütte<br />
+<strong>Address:</strong> Am Gesehr 38, 37444 St. Andreasberg, Deutschland<br />
+<strong>Latitude:</strong> 51° 43’ 22.5” N<br />
+<strong>Longitude:</strong> 10° 31’ 46.9” E<br />
+<strong>Altitude:</strong> ~705 m<br />
+<strong>Bortle scale:</strong> 4</p>
+
+<p><img src="walkway.jpg" alt="Eichsfelder Hütte walkway" class="image-flex" /> <img src="sunrise.jpg" alt="Sunrise at Eichsfelder hütte" class="image-flex" /></p>
+
+<p><img src="river.jpg" alt="River in Sankt Andreasberg" class="image-flex" /> <img src="sand.jpg" alt="River in Sankt Andreasberg" class="image-flex" /></p>
+
+<h1 id="a-few-facts-about-germnay">A few facts about Germnay</h1>
+
+<p><strong>Area:</strong> 357,588 km²<br />
+<strong>Population:</strong> ~83.6 Million (2026)<br />
+<strong>Capital:</strong> Berlin<br />
+<strong>Major cities:</strong> Hamburg, Munich, Cologne. Frankfurt (Main)<br />
+<strong>Official language:</strong> German<br />
+<strong>Currency:</strong> Euro (EUR)€<br />
+<strong>International dialing code:</strong>+49/0049</p>
+
+<p>Travelling in Europe in general, and in Germany in particular, is very safe. Most Germans — especially the younger generation — are fluent in English, therefore communicating with the locals will not pose much of a problem.</p>
+
+<p><img src="hike.jpg" alt="Hike path" class="image-flex" /> <img src="more-river.jpg" alt="Nature" class="image-flex" /></p>
+
+<h1 id="applying-to-the-iayc">Applying to the IAYC</h1>
+
+<p>To participate in the IAYC you must be between the <strong>ages of 16 and 24</strong> (both included) at the beginning of camp. <strong>Please do not contact the organisation asking for exceptions</strong>. Applications will be reviewed shortly after the deadline, and the results will be released sometime in April.</p>
+
+<p>If your application is successful, you will be expected to pay a participation <strong>fee of 1190 EUR</strong>, the vast majority of which will be used to cover accommodation and food for the three weeks of the IAYC. Once you receive your acceptance letter, <strong>you will have the option to pay the fee in two installments</strong>: at least  350 EUR must be sent within <strong>seven days</strong> of receiving your invitation; you will then have <strong>fourteen more days</strong> to send the remaining 840 EUR. After we receive your full participation fee, you will be sent a second information document with in-depth details about the camp, as well as the opportunity to contact other successful applicants to plan your travel to the IAYC. If you can afford to send the complete fee all at once by the first payment deadline, please help us by doing so.</p>
+
+<p>You can withdraw your application at any time before we receive the participation fee. If you wish to withdraw shortly after that, we will refund you, but we reserve the right to charge a 50 EUR administration fee. If you withdraw after the 1st of July, we will only refund you if we are able to find another applicant to take your spot, and we reserve the right to charge up to 100 EUR in fees.</p>
+
+<p><a href="https://apply.iayc.org">Click here to go to the application portal</a>. <strong>Please note that your application will not be sent until you hit submit</strong>, after which you will receive a confirmation email. In order to complete your application, you (or, if you are under age, your legal guardian) must upload a <strong>signed consent form in the corresponding field</strong>, which you will find in the application portal. When you apply to the IAYC, via the form, you are allowing us to process your data as per our <a href="/privacy/">data protection agreement</a>.</p>
+
+<p><strong>All participants are required to have valid health insurance for the duration of the camp</strong>. In case your application is successful, you must send a copy of your insurance certificate (valid in Germany) to us. Citizens of the European Union may send a scan of their European Health Insurance card.</p>
+
+<p>If you need a <strong>visa to enter Germany</strong>, please contact the German embassy or foreign office in your country as soon as possible to find out what documents you will need. <strong>We strongly recommend making an appointment for your visa ahead of time</strong>, even if your application has not yet been accepted. Once you have been accepted into camp, the <strong>IAYC can provide a letter of invitation upon request. Otherwise, obtaining a visa is your responsibility</strong>. When applying for a visa, <strong>include only the dates necessary for the camp and travel</strong>, as asking for additional days might minimise your chances of having your visa accepted.</p>
+
+<p><img src="eclipseSun.jpg" alt="Solar eclipse" class="image-flex" /></p>
+
+<h1 id="the-iayc-grant-program">The IAYC grant program</h1>
+
+<p>The International Workshop for Astronomy (IWA) is a non-profit organisation run by volunteers that aim to promote international collaboration, spread astronomical knowledge, and teach young people to work scientifically on their own.</p>
+
+<p>As part of our goals at IWA, we offer financial support to participants who may otherwise not be able to afford to come to camp. Our grant program is supported by donations from institutions and individuals from all around the world, including many previous participants. For the 61st IAYC, we are able to offer three types of grants:</p>
+
+<ul>
+  <li>
+    <p><strong>IWA grants are open to anyone who is eligible to apply to the IAYC</strong>. These grants are funded by IWA and contributions from private donors. <strong>The IWA grants prioritise first-time participants</strong>.</p>
+  </li>
+  <li><strong>The Wilhelm and Else Heraeus (WE-H) Foundation grants are open to residents of Germany (of any nationality) and German citizens.</strong>. These grants are funded by gracious donations from the Wilhelm und Else Heraeus-Stiftung. If you apply to this program, we may ask for proof of eligibility.<img src="heraeus-foundation.jpg" alt="Heraeus Foundation" class="image-flex" /></li>
+  <li><strong>The Zaklada MIOC Alumni grant. Open to students at the XVth Gymnasium in Zagreb, Croatia</strong>. This is a fully funded grant by the Croatian IAYC alumni community.</li>
+</ul>
+
+<p><strong>Please be aware that none of the grants are able to cover travel costs</strong>. We encourage grantees to explore local funding options for travel costs, if necessary, and tell us how they plan to cover that expense. The IWA grants are awarded according to need and may cover up to the full participation fee.</p>
+
+<p>To apply for a grant, you must complete the additional grant application section of your online application. This will include sending a <strong>2-3-minute-long video</strong> introducing yourself, explaining your motivation for wanting to join the IAYC, why you require a grant, and how you are planning to cover your travel expenses. Please send your video to <a href="mailto:info@iayc.org">info@iayc.org</a> via the cloud service <a href="https://wetransfer.com">wetransfer.com</a> with the title “Grant video [your Name] IAYC 2027”. <strong>The deadline for the video is the same as for general applications. Note that grant applications missing the video will not be considered</strong>.</p>
+
+<p>Due to our limited funds, we expect grant applicants to attempt to find alternative ways of support parallel to our grant program. If you have any questions regarding the grant programs, or you would like some guidance regarding institutions in your country that may be able to help you with fundraising, please contact <a href="mailto:info@iayc.org">info@iayc.org</a>.</p>
+
+<p><img src="12.jpg" alt="Grant recipients" class="image-flex" /> <img src="eclipse.JPG" alt="Scholarship program" class="image-flex" /></p>
+
+<p><img src="20.JPG" alt="International participants" class="image-flex" /></p>
+
+<h1 id="observing">Observing</h1>
+
+<p>Eichsfelder Hütte is located in an area of little light pollution, and therefore has very dark skies. Observing may take place during working group sessions as part of your project, or after midnight meal when the telescopes are available for everyone. Catch a glimpse of a celestial object through a telescope or lie down in your sleeping bag and enjoy the view!</p>
+
+<p>Don’t worry if you’ve never observed before, the leaders and other participants are always happy to show you how it’s done and offer support. Everyone has the chance to learn how to use a telescope.</p>
+
+<p>Last but not least, we’ll also have a <strong>Dark Room</strong>. This means you’ll have the opportunity to take film pictures and learn to develop them yourself. You’re also welcome to bring your own telescope or binoculars. Take a look at our <a href="https://iayc.org/equipment/">equipment list</a> to see a list of the <strong>telescopes and CCD cameras</strong> we have available.</p>
+
+<p><img src="MilkyWay.jpg" alt="Milky Way" class="image-flex" /> <img src="11_alternative.jpg" alt="Night sky observation" class="image-flex" /></p>
+
+<p><img src="mw_ppl_crpd.png" alt="Songs outside" class="image-flex" /> <img src="cluster.jpg" alt="Sun" class="image-flex" /></p>
+
+<h1 id="diversity">Diversity</h1>
+
+<p>We are dedicated to making the camp accessible to all, and especially welcome applications from those belonging to minority groups. If you require time away from the schedule for prayers, or if you have any questions about accessibility or dietary concerns, please do not hesitate to get in touch via <a href="mailto:info@iayc.org">info@iayc.org</a>. <a href="/diversity/">You can read more on our policy on diversity here</a>.</p>
+
+<p><img src="freeTime.JPG" alt="Football competition" class="image-flex" /> <img src="eclipse2.JPG" alt="Eclipse day 2026" class="image-flex" /></p>
+
+<p><img src="nap2.JPG" alt="NAP activities" class="image-flex" /> <img src="nap4.JPG" alt="NAP activities" class="image-flex" /></p>
+
+<h1 id="choosing-your-working-group">Choosing your Working Group</h1>
+
+<p>Working Groups (WGs) are an integral part of the IAYC experience. Not only do they represent the bulk of your scientific work at camp, but they are also the place where you might meet your closest friends! When submitting your application, you will have the chance to rank those WGs you are most interested in, so please read through the following section carefully!</p>
+
+<div class="flex flex-col gap-12">
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">AMOGUS - Algorithms Modeling Observables to Guess the Universe's Secrets </h3>
+      <p><em>Tags: machine learning, programming, data processing, simulation</em></p>
+
+<p>Does it ever frustrate you how much our world feels invisible, driven by lumbering masses of data and opaque machine decisions? Do you feel the physicist’s urge to understand the underlying workings of modern tech but find only walls of buzzwords and slop? Does it make you want to… vent?</p>
+
+<p>Machine learning is as old as computers themselves, but only in the last two decades or so have we achieved the scale of information that makes them helpful in our day-to-day lives. Now, in the data-rich world of astronomy, it’s sometimes the only way to glean structural insights from previously intractable volumes of observational data. How else would you reliably guess the redshifts of faraway galaxies just based on their blobbiness and color? Catch an anomalous spectral signature buried in terabytes of other files? Improve simulation speed by repurposing modern transformer architectures from their original use in language models, capturing long-range patterns in flux measurements? In this working group, you could learn all this and more, with hands-on coding projects where you post-train or fine-tune models with your fellow crewmates.</p>
+
+<p>That’s right, we’ll be downloading data for training, fixing wiring in our models, and fueling our engines with working group snacks. In this particular lobby we won’t be voting anyone out. Unless of course you sabotage someone else’s run. Let’s get sussy, bakas!</p>
+
+
+      <p class="mb-1"><strong>Zooey</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_zooey.jpg" alt="Zooey" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Let’s goooo! Zooey’s back for a third time as a leader! This Silicon Valley techie brings energy and enthusiasm wherever she goes. Whether you want to know how AI actually works, where in the Bay Area you can get the best boba or if you want to swap skin care tips, Zooey’s got you. Luckily she is also a top-tier yapper, so go ask her about her travels to Asia, her dog, or why skating is the greatest sport in the world. You are guaranteed to leave the conversation with a smile on your face, so don’t miss out on getting to know her!</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:zooey@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">FOSSIL - the Future hOldS unforeSeeable opportunIties and chaLlenges</h3>
+      <p><em>Tags:  environment, colonisation, sci-fi, sociology, theoretical</em></p>
+
+<div align="center">
+<i>“It's the end of the world as we know it, and I feel fine…”<br />
+— R.E.M.</i>
+</div>
+
+<p>Science fiction is full of stories of first contact with alien lifeforms, galactic confederations, and humankind expanding beyond Earth and colonising distant planets. It gives us a fantastic playground to imagine technologies solving all our current problems and to explore new ways for intelligent lifeforms to coexist, but it also projects the fears and challenges of today’s society.</p>
+
+<p>In FOSSIL, we will look at sci-fi from a societal angle, exploring how the genre changed with our technical advances and scientific understanding of the universe. We will investigate who gets represented in sci-fi and science. Drawing inspiration from authors like Becky Chambers and Ursula K. Le Guin, we will discuss mutual aid, gender and alternative forms of community in the future. We will also have a look at how sci-fi is inspired by current day problems, such as rapid global change and climate change inspiring the emerging genre of climate-fiction. How can we dream about terraforming distant planets, when we can’t even understand the climate and complex ecosystem functions of our own planet? What responsibilities come with planetary exploration?We’ll let our minds run wild, imagining possible and impossible futures together. It doesn’t matter if you consider yourself a sci-fi expert or simply enjoy daydreaming; as long as you bring an open mind and curiosity, you’ll fit right in and we’re all here to learn from each other. So pack your favourite sci-fi novels and I’ll do my best to make sure you have a great time at the IAYC. Very excited to meet you all in Germany!</p>
+
+
+      <p class="mb-1"><strong>Wanda</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_wanda.jpg" alt="Wanda" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>It’s high time you meet our very own IAYC dinosaur Wandasaurus! Wanda’s first camp was back in 2015 with this being their 6th camp as a leader. They’re one of the most genuine and lovely people you’ll meet, be sure to talk to them!. Currently doing a masters in Global Change Ecology you can ask them about their semester abroad in Nigeria or their internship in Ghana. They’re part of a protest drumming group and have many interests such as ultimate frisbee, gardening, reading and many others you’ll just have to ask them about. You can often find them walking around barefoot in nature or climbing trees!</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:wanda@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">GOOFY - Gathering infOrmation On liFe through diY electronics </h3>
+      <p><em>Tags: electronics, practical, diy, programming</em></p>
+
+<p>Space is a pretty dangerous place to be for a human being. Although, maybe that’s an understatement. Space is deadly for humans. But then, how come we have sent astronauts to space that actually came back to earth, alive? This is where engineering comes into play. And at this point, the ISS and space shuttles might come to mind. And yes, those are engineering wonders! But in GOOFY we want to think smaller. Way smaller.</p>
+
+<p>Have you ever wondered how a spacesuit knows the astronaut inside is healthy? Or if a tiny leak is starting before anyone says a word?  Or how a smartwatch turns a heartbeat into a number on your screen, and what’s really going on inside your phone?  In GOOFY we want to not only understand how these things work, but actually design and build our own electrical circuits. Whether you want to pick up faint signals from the human body, experiment with environmental sensors, or clean up noisy signals, you’ll get hands-on with turning physics and biology into working electronics.</p>
+
+<p>It doesn’t matter if you’ve never soldered a wire in your life or you already dream in schematics and Python scripts, in GOOFY we will find a project for you. All you need to bring is your enthusiasm, some curiosity, and the emotional strength to stare at a breadboard wondering why nothing is working. I will bring resources, electronic components and most importantly, lots of cookies!</p>
+
+<p>See you in Germany!</p>
+
+      <p class="mb-1"><strong>Franzi</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_franzi.jpg" alt="Franzi" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Whether boulders, unicycles, or 4” wide kitchen tables, there is one guarantee in life, Franzi can scale anything. Since 2023 she’s been an IAYC fixture and is returning for her 2nd year as a leader! Much like her favourite animal, the chamois, you can often catch her climbing steep mountains, and unlike the chamois, studying physics at Heidelberg. Ask her to play a round of Set, but don’t be misled by her infinite chill– she WILL lock in. There’s so much to love about Franzi, so make sure you get to know her!</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:franzi@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">LAIKA - anaLysing mechAnIcs from the sKy Above us </h3>
+      <p><em>Tags: celestial mechanics, theory, orbits, baby programming</em></p>
+
+<div align="center">
+<i>“Newton’s third law. You got to leave something behind”<br />
+— Joseph Cooper</i>
+</div>
+<p>Gravity, one of the four fundamental interactions: unlimited spatial reach, dominant on astronomical and cosmological scales. The first one to be mathematically formulated and understood, and even so, the only one that prevents a unified Theory of Everything.</p>
+
+<p>This is the force that dictates the motion of observable bodies in the Universe. Have you ever wondered how this works? How with trivial [ ;) ] math equations are we able to describe our reality? If while stargazing you’ve ever questioned how the physics behind the movement of celestial bodies works, LAIKA is your place! 
+Do you want to prove that Earth is rotating, and not the other way around? Or maybe you want to become an ESA engineer and design a mission using gravitational pull to arrive even further? Maybe you want something more theoretical: how about how our planets move? Would you like to discover a new planet just with math? Or would you like to prove the existence of points with no gravity pull? If any of these questions has piqued your curiosity, then LAIKA is for you!
+Maybe this is your first time working with orbits, or maybe you are a complete amateur with Lagrange. But don’t worry about your knowledge: we’ll find a project that suits you! 
+I’ll be there to help you during three weeks: I will provide coffee, tea and cookies for those moments when maths and physics seem too much. You just need to bring your enthusiasm, a smile and will to have fun and learn from the process. I’ll have your back.  I’ll provide a cozy atmosphere to let Newton, Lagrange and Kepler’s ideas enlighten us. 
+See you in Germany!</p>
+
+
+      <p class="mb-1"><strong>Laura</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_laura.jpg" alt="Laura" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Meet the eSpanish whirlwind Laura, coming back for her fifth camp and second as a leader, but still the youngest leader on the block! Laura is a yapper (consider yourselves warned), and I can assure you that you will instantly fall in love with her excitement and infectious energy. She’s in her third year of studying physics in Madrid, and most enthusiastic about the astrophysics-portion of it, especially when it involves maths. In her spare time, she loves reading, so make sure to have a chat about her favourite books! At camp, she’s a huge fan of star parties, so count her in if you’re throwing one!</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:laura@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">RAPTOR - colouRful spectrA reveal exoPlaneTs and their ORigins </h3>
+      <p><em>Tags: data analysis, coding, spectroscopy, planet formation, exoplanets</em></p>
+
+<div align="center">
+<i>“It is the mysterious organon on which Nature plays her music of the spectra”<br />
+— Arnold Sommerfeld</i>
+</div>
+
+<p>With a telescope (and a camera), we can take an image of the night sky. If we’re adding spectroscopy to the mix, we can look behind that image, and study the characteristics of the thing sending light to us, and technically also everything the light passes through on the way to us! In spectroscopy, we can study the energy composition of light, which tells us about the atoms or molecules in the gas, its temperature and density, and even its movement in the universe!</p>
+
+<p>Buckle in, grab your laptop, and get cozy, because in RAPTOR we will explore this colourful world of spectroscopy! Have you ever wondered how we know about exoplanets without being able to see them directly? Or how we learn about the formation of these exoplanets? How come some seem to have a different chemical composition than others? In RAPTOR, we will work with data sets from real life professional telescopes (is an 8m mirror enough for your liking or would you rather have a 39m mirror?) to tackle these questions. If you have your own ideas, let me know and we can see what telescope data we can get our hands on!</p>
+
+<p>It doesn’t matter whether you’re already a pro at coding and know your way around spectra or have no clue what any of those words mean - we’ll find the right project for you, I have no doubt! Come join the rainbow in RAPTOR, I’ll provide the cookies (:</p>
+
+
+      <p class="mb-1"><strong>Cade</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_cade.jpeg" alt="Cade" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Screech! What’s that? A smiley dinosaur? No, it’s Cade, your trustworthy German doing a PhD in planet formation!  This year he will be returning for his eighth camp after his first camp in 2019, as a first time leader. Don’t be afraid, his warm and kind personality will make you feel at home. Do you wanna share your LEGO collection or do some crafts? You’ve found the right peer! Ask him about music, he plays the harp and sings in a choir. Maybe you are lucky enough and hear him playing!</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:cade@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">SHOEY - obServing tHe wOnders of thE skY </h3>
+      <p><em>Tags: observing telescopes, astrophotography, data analysis</em></p>
+
+<p>Ever wanted to look through a telescope? How about capture an image of a distant nebula or galaxy? Or maybe you want to stick closer to home and explore our solar system. In this working group, we’ll get hands-on with a variety of telescopes and cameras, learn our way around the night sky and turn the light we collect into scientific measurements and, perhaps more importantly, pretty pictures. There’s plenty to discover in the light that reaches us, and you don’t need a fancy observatory to start investigating.</p>
+
+<p>Your project could include capturing and processing images of deep-sky objects, following a variable star’s brightness changes, exploring the colours of stars, measuring the size of lunar craters, or downloading images from weather satellites. Whether you’re drawn to beautiful pictures or scientific interpretation, we’ll find a project that suits you. Or you can bring your own ideas and equipment along! And when the clouds inevitably come, we’ll have observations to analyse, images to stack, and clear nights to plan for.</p>
+
+<p>Whether you’re a seasoned pro who uses their telescope on every clear night, or a complete beginner who’s never looked through an eyepiece, all are welcome here in SHOEY. We’ll learn together, share our knowledge, express our frustrations with telescopes, and most of all have fun.</p>
+
+<p>Can’t wait to see you in Germany!</p>
+
+
+      <p class="mb-1"><strong>Alex</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_alex.jpg" alt="Alex" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Look who flew all the way from Australia for his first camp as a leader! Alex Green, the telescope machine, is currently doing his Masters of Astronomy at the Swinburne University of Technology. He’s your guy if you’re looking to better understand how to use telescopes and take and edit astrophotos! In camp you can find him chilling with people in the observing field, playing the guitar and sharing fun facts about Australia and literally any other topic! Ask him about his own super awesome astrophotography and his favorite activity regarding a shoe, there’s always much to learn from him! :D</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:Alex@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">STARMONY - STARs Make me want tO siNg with You all </h3>
+      <p><em>Tags: music, philosophical astronomy, psychology, history, data analysis, culture</em></p>
+
+<div align="center">
+<i>“Music is an explosive expression of humanity.”<br />
+— Billy Joel</i>
+</div>
+
+<p>Music is a powerful, magical device able to make sense of things that our rational reasoning can’t even begin to explain. But at the same time, musical pieces are packed with math and science! In a similar way, the feeling when you realise how vast the universe is, just by looking at the stars, is something only music and other art forms can capture; and at the same time, the vastness of space is packed with math and science!</p>
+
+<p>Humans have tried and succeeded numerous times in representing space and its celestial bodies by composing melodies, but have you ever wondered why exactly certain melodies remind you of space? What goes through a composer’s mind while creating a “space” soundtrack? And if we were to go a bit back in time, when did philosophers start to associate music with astronomy? What about the scientists that created sounds directly out of space data? How does that work, and is there a specific planetary system whose planets’ orbits create a beautifully ratioed harmony, mayhaps?</p>
+
+<p>In STARMONY, we will explore these questions and more, one note at a time! Whether you are interested in music theory, music’s history and its connection with astronomy or just love Clair de Lune, Interstellar’s soundtrack, or Super Mario Galaxy’s theme, we’ll find something that will pique your interest and perk your ears, literally!</p>
+
+<p>Bring your headphones, your enthusiasm and curiosity, and I’ll bring snacks, tea, coffee, and yapping energy! I can’t wait to meet you, listen to music together, and harmonise our way towards the stars. See you soon!</p>
+
+      <p class="mb-1"><strong>Gilda</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_gilda.jpg" alt="Gilda" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>This Italian ball of energy is Gilda! After three camps as a participant, she’s here for the first time as a leader! A second year philosophy student studying at the University of Pavia, in her spare time she loves making videos, taking theatre lessons, and playing piano. At camp you will always find her in the middle of a conversation, so feel free to talk to her about anything and everything. Whether you just want to have a laugh or talk about the intricacies of life, Gilda is always there with a smile and an open mind :P</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:gilda@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">NAP - Non-Astronomical Program</h3>
+      <p>Tired of clouds not letting you observe at night, getting nonsensical errors from your project’s code and just need some time to decompress? Fret not, leave all your worries aside, it’s time to partake in NAP!</p>
+
+<p>At the IAYC we have scheduled mandatory fun in between working group sessions so you can get a break from your challenging projects for a while. During the Non-Astronomical Program sessions we will play games you haven’t played since you were a child as well as learn about each other’s cultures, sing songs, read poetry and much more! After NAP you’ll leave refreshed and ready to tackle the pesky code once more.</p>
+
+<p>When we’re not doing NAP I will be organising the camp schedule which gets pretty busy. I’ll slot in talks, workshops, competitions and any other activity you can think of. This schedule depends on the NAP and the participants so come let me know your ideas. If you’re feeling a bit crafty I will give you a bunch of supplies, and if anything breaks there will be loads of sticky tape on deck to fix anything.</p>
+
+<p>So bring your blindfolds and isomats, it’s time to take part in NAP and have a good time!</p>
+
+<p>See you in Germany,</p>
+
+
+      <p class="mb-1"><strong>Dylan</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_dylan.jpg" alt="Dylan" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Behold – the supreme NAP overlord aka Dylan! Don’t be intimidated, Dylan is very chill and one of the coolest people you can meet, so make sure you talk to him. He has been around for some time, with his first IAYC in 2017, so he has his fair share of stories to tell. Being a very responsible grown-up, Dylan is working in Computer Vision, but his real priorities lay in finally beating the 100x100 minesweeper map and expanding his LEGO collection. Dylan is famous for his deadpan humour, but he is also a great listener and always there to support you.</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:dylan@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+  
+
+  <div class="flex flex-col md:flex-row gap-6 items-start">
+    <div class="prose flex-2 min-w-0">
+      <h3 class="!font-primary !normal-case !text-2xl !font-semibold !text-light-purple">GEN - General Coordinator</h3>
+      <p>So you’re wondering what the General Coordinator of the IAYC does, right? It’s easy to miss how much work goes on behind the scenes to make sure camp runs smoothly and everyone has a great time.</p>
+
+<p>As the GEN it’s my job to make sure everything is working right from start to finish. You need hot food and all the tea and coffee you can lay your hands on when we get up at midday? I’ll be constantly keeping up with the staff of the house to keep us fed and watered. You can’t fit enough clothes for 3 weeks of camp into your suitcase (for some reason)? I’ll see to it that we can do at least some laundry during the camp, just don’t count on weekly washes.
+Aside from the day to day running of the camp it’s also my job to handle any problems that come up. Water not running, the heating/cooling is broken, your leader is missing/sick, and anything else you can think of. It’s up to me to deal with issues as they arise so that you don’t have to, and find solutions that keep things feeling seamless and smooth.</p>
+
+<p>During camp, you can come talk to me about anything, whether it‘s about your project not working, FOMO taking over or the fact that you haven‘t slept in 3 days because you stayed up observing all night – I‘m here for you. (But beware: if the last one applies, I will force you to go to bed!)</p>
+
+
+      <p class="mb-1"><strong>Dara</strong></p>
+    </div>
+    <div class="flex-1 min-w-0 text-left">
+      <div class="text-center mb-4">
+        <img src="/working-groups/2027/leader_images/iayc_2027_dara.jpg" alt="Dara" class="w-full md:w-full max-w-xs mx-auto md:max-w-none h-auto rounded-lg border-2 border-dark-purple" />
+      </div>
+      <div class="italic"><p>Introducing this year’s GEN, it’s Dara! Dara has been a part of IAYC since 2019, becoming a leader in 2025, making this year their third time as a leader. Besides being an incredibly gifted poet, they have an infectious personality that lights up any room they step foot in. Currently living in the USA, Dara studied physics at EPFL in Switzerland. Curious what your future has in store for you? You might be able to get them to do a tarot reading for you. Nevertheless you’re sure to have great conversations and a delightful time around Dara!</p>
+</div>
+      <div class="mt-4 text-center">
+        <!-- <p><a href="mailto:dara@iayc.org" -->
+            <!-- class="text-blue underline hover:text-light-red active:text-light-red">Contact</a></p> -->
+      </div>
+    </div>
+  </div>
+  
+</div>
+
+<h1 id="the-iayc-timeline">The IAYC timeline</h1>
+
+<p><strong>Application deadline:</strong> 26th of March 2027, 23:59 (CET)<br />
+<strong>Application results:</strong> End of April<br />
+<strong>First payment deadline:</strong> Seven days after receiving your offer. 350 EUR. If you can afford to pay the full fee here, please help us by doing so.<br />
+<strong>Second payment deadline:</strong> Two weeks after the first payment deadline. 840 EUR<br />
+<strong>IAYC 2027:</strong> 8th-28th of August, 2027</p>
+
+<h1 id="any-questions">Any questions?</h1>
+
+<p>If you have any questions that are not answered by this page, please check our <a href="/faq/">Frequently Asked Questions</a> (FAQ) page. If you are still in need of additional information, do not hesitate to contact <a href="mailto:info@iayc.org">info@iayc.org</a>. We will try to answer you within a couple of days.</p>
+
+<p><img src="sunset2025.jpg" alt="Sunrise" class="image-flex" /> <img src="sunsetPeople.jpg" alt="Sunset" class="image-flex" /></p>
+
+<p><strong>Please make sure you have read this document, as well as the FAQ page, carefully</strong>. We are constantly contacted with questions which are clearly answered here.</p>
+
+<p>We look forward to receiving your application and to seeing you in Germany!
+Clear skies from all of us,</p>
+
+<p><em>Alex, Cade, Dara, Dylan, Franzi, Gilda, Laura, Wanda and Zooey</em></p>
+
+<h1 id="supporters-of-the-iayc">Supporters of the IAYC</h1>
+
+<p>We are very grateful to the following organisations for their sponsorship
+towards the IAYC 2027. If you are interested in sponsoring us and would like
+your organisation to be listed here, please contact us at
+<a href="mailto:sponsorship@iayc.org">sponsorship@iayc.org</a>.</p>
+
+<ul>
+  <li>Wilhelm und Else Heraeus-Stiftung</li>
+  <li>Julius-Maximilians-Universität Würzburg, Faculty of Physics and Astronomy</li>
+  <li>Zaklada MIOC Alumni</li>
+  <li>Faulkes Educational Trust</li>
+</ul>
+
+<p><img src="FinalStarTrail.png" alt="Astrophoto" class="image-flex" /></p>
+
+</article>
+
+<!-- Floating Table of Contents -->
+
+<div id="toc-dock"
+	class="fixed bottom-4 left-0 right-4 z-70 h-0 flex justify-end items-end pointer-events-none">
+	<div id="toc-panel"
+		class="menu-panel absolute bottom-16 right-0 max-w-[calc(100vw-2rem)] lg:max-w-sm shadow-xl shadow-black invisible pointer-events-auto">
+		<ul id="toc" class="section-nav">
+<li class="toc-entry toc-h1"><a href="#about-the-iayc-2027">About the IAYC 2027</a></li>
+<li class="toc-entry toc-h1"><a href="#a-few-facts-about-germnay">A few facts about Germnay</a></li>
+<li class="toc-entry toc-h1"><a href="#applying-to-the-iayc">Applying to the IAYC</a></li>
+<li class="toc-entry toc-h1"><a href="#the-iayc-grant-program">The IAYC grant program</a></li>
+<li class="toc-entry toc-h1"><a href="#observing">Observing</a></li>
+<li class="toc-entry toc-h1"><a href="#diversity">Diversity</a></li>
+<li class="toc-entry toc-h1"><a href="#choosing-your-working-group">Choosing your Working Group</a></li>
+<li class="toc-entry toc-h1"><a href="#the-iayc-timeline">The IAYC timeline</a></li>
+<li class="toc-entry toc-h1"><a href="#any-questions">Any questions?</a></li>
+<li class="toc-entry toc-h1"><a href="#supporters-of-the-iayc">Supporters of the IAYC</a></li>
+</ul>
+	</div>
+
+	<button id="toc-toggle"
+		class="menu-button pointer-events-auto w-12 px-0 gap-0 h-12 lg:w-auto lg:px-5 lg:gap-2 bg-dark-red text-white hover:brightness-150 active:brightness-150 rounded-full shadow-toc-glow"
+		aria-label="Toggle Table of Contents">
+		<i id="toc-icon" class="fas fa-list-ul text-xl"></i>
+		<span class="hidden text-sm font-semibold tracking-wide lg:inline">Contents</span> </button>
+</div>
+
+<!-- Load unified menu JavaScript -->
+<script src="/assets/js/menu.js"></script>
+
+
+  </main>
+  <footer class="p-8 border-t border-dark-purple mx-4">
+  <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+    <div class="text-left">
+      <h3 class="text-sm! mb-2">Contact</h3>
+      <div class="text-xs">
+        <p class="mb-1">
+          General enquiries and information:
+          <a href="mailto:info@iayc.org" class="text-blue-300!">info@iayc.org</a>
+        </p>
+        <p class="mb-1">
+          President (Francesco Gili):
+          <a href="mailto:board@iayc.org" class="text-blue-300!">board@iayc.org</a>
+        </p>
+        <p class="mb-1">
+          Webmaster (Zooey Nguyen):
+          <a href="mailto:webmaster@iayc.org" class="text-blue-300!">webmaster@iayc.org</a>
+        </p>
+      </div>
+    </div>
+    <!-- IAYC Logo -->
+    <div class="flex justify-center order-first md:order-none">
+      <img src="/assets/images/logos/Logo_IAYC_color.png" alt="IAYC Logo" class="h-36" />
+    </div>
+
+    <div class="text-left md:text-right">
+      <h3 class="text-sm! mb-2">Legal</h3>
+      <div class="text-xs">
+        <p class="mb-1">
+          IWA e.V. is registered at the Amtsgericht Frankfurt (Oder), under registration number VR 6910.
+        </p>
+        <p>
+          <a href="https://iayc.org/privacy" class="text-blue-300!">Privacy Policy</a>
+          |
+          <a href="https://iayc.org/about-iwa" class="text-blue-300!">About IWA</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+
+</html>

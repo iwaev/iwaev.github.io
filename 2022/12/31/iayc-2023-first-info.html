@@ -111,6 +111,13 @@
   <!-- Apply button in the desktop navbar (shown when the latest camp post is a first-info) -->
   
   
+  <div class="hidden md:flex items-center">
+    <a href="https://apply.iayc.org"
+      class="rounded-full px-4 py-2 text-white font-medium transition-all bg-dark-red hover:brightness-150 active:brightness-150">
+      Apply
+    </a>
+  </div>
+  
 
   <!-- Mobile menu button -->
   <div class="md:hidden flex items-center">
@@ -170,6 +177,14 @@
 
       <!-- Apply Button (shown when the latest camp post is a first-info) -->
       
+      
+      <div class="my-4">
+        <a href="https://apply.iayc.org"
+          class="bg-dark-red rounded-full text-xl text-center text-white items-center justify-center gap-2 w-full hover:brightness-150 active:brightness-150"
+          style="padding: 1rem 2rem !important;">
+          <i class="fas fa-rocket"></i> Apply Now
+        </a>
+      </div>
       
     </div>
 
@@ -672,7 +687,7 @@ Well, ask no more - that‘s what I‘m here for.</p>
 <!-- Floating Table of Contents -->
 
 <div id="toc-dock"
-	class="sticky bottom-4 z-70 h-0 -mr-4 lg:mr-0 flex justify-end items-end pointer-events-none">
+	class="fixed bottom-4 left-0 right-4 z-70 h-0 flex justify-end items-end pointer-events-none">
 	<div id="toc-panel"
 		class="menu-panel absolute bottom-16 right-0 max-w-[calc(100vw-2rem)] lg:max-w-sm shadow-xl shadow-black invisible pointer-events-auto">
 		<ul id="toc" class="section-nav">
@@ -692,7 +707,7 @@ Well, ask no more - that‘s what I‘m here for.</p>
 	</div>
 
 	<button id="toc-toggle"
-		class="menu-button pointer-events-auto w-12 px-0 gap-0 h-12 lg:w-auto lg:px-5 lg:gap-2 bg-dark-red text-white hover:brightness-150 active:brightness-150 rounded-full"
+		class="menu-button pointer-events-auto w-12 px-0 gap-0 h-12 lg:w-auto lg:px-5 lg:gap-2 bg-dark-red text-white hover:brightness-150 active:brightness-150 rounded-full shadow-toc-glow"
 		aria-label="Toggle Table of Contents">
 		<i id="toc-icon" class="fas fa-list-ul text-xl"></i>
 		<span class="hidden text-sm font-semibold tracking-wide lg:inline">Contents</span> </button>

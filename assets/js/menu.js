@@ -116,6 +116,19 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
+  // Open the TOC on load when it fits beside the article column.
+  const tocToggle = document.getElementById("toc-toggle");
+  const tocPanel = document.getElementById("toc-panel");
+  const prose = document.querySelector("article.prose");
+
+  if (tocToggle && tocPanel && prose) {
+    const panelRect = tocPanel.getBoundingClientRect();
+    const proseRect = prose.getBoundingClientRect();
+    if (panelRect.left >= proseRect.right) {
+      tocToggle.click();
+    }
+  }
+
   // ========================================
   // TABLE OF CONTENTS FUNCTIONALITY
   // ========================================
